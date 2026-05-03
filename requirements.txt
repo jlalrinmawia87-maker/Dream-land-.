@@ -1,0 +1,32 @@
+# J Lalrinmawia Dream Land — Backend Dependencies
+# Install: pip install -r requirements.txt
+
+# ── Web Framework ─────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+
+# ── Database ──────────────────────────────────────────────────────
+motor==3.6.0               # Async MongoDB driver
+pymongo==4.10.1
+
+# ── Auth & Security ───────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# ── Config ────────────────────────────────────────────────────────
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# ── HTTP Client (for AI APIs) ─────────────────────────────────────
+httpx==0.28.0
+
+# ── Payments ─────────────────────────────────────────────────────
+razorpay==1.4.2
+
+# ── Notifications ────────────────────────────────────────────────
+twilio==9.3.7
+
+# ── Production Server ─────────────────────────────────────────────
+gunicorn==23.0.0
